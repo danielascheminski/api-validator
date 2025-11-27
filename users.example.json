@@ -1,0 +1,7 @@
+{
+  "admin": {
+    "email": "admin@example.com",
+    "full_name": "Administrador",
+    "hashed_password": "$2b$12$examplehashedpasswordxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  }
+}
